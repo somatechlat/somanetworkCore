@@ -16,8 +16,8 @@ One login, routed by principal: SYS ADMIN operates **this** console
 |---|---|---|
 | **somanetworkCore** (this) | SomaNetworkCore | The kernel: companies, `Tenant × Module` assignment, Roles & Profiles + access matrix, provisioning wizard, platform audit |
 | [SomaFoodTracking](https://github.com/somatechlat/somaFoodTracking) | SomaFoodTracking | Module — farm-to-fork (farms, crops, traceability, GS1, labs, cannabis, POS) |
-| SomaLogistics *(at kickoff)* | SomaLogistics | Module — dispatch, cold chain, guía 06 |
-| SomaPOS *(at kickoff)* | SomaPOS | Module — farm-gate point of sale |
+| [SomaLogistics](https://github.com/somatechlat/somaLogistics.git) | SomaLogistics | Module — dispatch, cold chain, guía 06 |
+| [SomaPos](https://github.com/somatechlat/SomaPos.git) | SomaPos | Module — farm-gate point of sale |
 | SomaMarket *(at kickoff)* | SomaMarket | Module — buyer-facing listings |
 
 A **module** is a named product subscribed per company (`Tenant × Module`).

@@ -42,6 +42,15 @@ second module (SomaLogistics — announced as imminent).
   mailer) either move into `soma-kernel`-adjacent shared packages or are
   re-exposed as kernel services — decided per-module at kickoff.
 
+## Module repositories (DEC-L32, 2026-12-09)
+
+| Product | Repository | State |
+|---|---|---|
+| SomaNetworkCore (kernel) | `https://github.com/somatechlat/somanetworkCore.git` | this repo |
+| SomaFoodTracking (food) | `https://github.com/somatechlat/somaFoodTracking.git` | live — Phase 1 monorepo |
+| SomaLogistics | `https://github.com/somatechlat/somaLogistics.git` | created — Phase 2 trigger |
+| SomaPos | `https://github.com/somatechlat/SomaPos.git` | created (spec + RFP: `docs/24`) |
+
 ## 4. Cut line (normative)
 
 The kernel contract is exactly the surface in the README: permission
